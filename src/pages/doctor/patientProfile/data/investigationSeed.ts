@@ -1,0 +1,38 @@
+export const INVESTIGATION_SEED = [
+  {
+    sn: 1,
+    dateTime: "15-Feb-2020 10:25 AM",
+    patientType: "Out-Patient",
+    investigation: "HVS",
+    amount: "N 4,000.00",
+    doctor: "Dr. Chibuzor",
+    hasResult: true,
+  },
+  {
+    sn: 2,
+    dateTime: "16-Feb-2021 10:25 AM",
+    patientType: "In-Patient",
+    investigation: "FBC",
+    amount: "N 6,500.00",
+    doctor: "Dr. Chibuzor",
+    hasResult: true,
+  },
+  {
+    sn: 3,
+    dateTime: "17-Feb-2022 10:25 AM",
+    patientType: "Out-Patient",
+    investigation: "Urinalysis",
+    amount: "N 3,000.00",
+    doctor: "Dr. Chibuzor",
+    hasResult: true,
+  },
+  {
+    sn: 4,
+    dateTime: "18-Feb-2023 09:15 AM",
+    patientType: "Out-Patient",
+    investigation: "Malaria RDT",
+    amount: "N 1,500.00",
+    doctor: "Dr. Chibuzor",
+    hasResult: false,
+  },
+];
