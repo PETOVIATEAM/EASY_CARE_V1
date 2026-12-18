@@ -49,7 +49,7 @@ export default function PatientEmergencyReg({
             inputClass="!w-full rounded-lg outline outline-[#A5A5A5] focus:outline-txt px-4 py-5"
             enableSearch={true}
             value={formData?.emergencyContactPhone}
-            name="emergencyContactPhone"
+            inputProps={{ name: "emergencyContactPhone" }}
             onChange={handlePhoneChange}
           />
         </div>
